@@ -1,0 +1,39 @@
+Personal Resume
+==================================================
+
+Name: Hong Gil-Dong
+Resident Registration Number: 990101-1234567
+Email: hong.gildong@example.com
+Phone: 010-1234-5678
+Address: 123 Yulgok-ro, Pohang, Gyeongbuk, Republic of Korea
+
+--------------------------------------------------
+Education
+--------------------------------------------------
+- Handong Global University (2019 - 2024)
+  B.S. in Computer Science and Electrical Engineering
+  GPA: 3.92 / 4.30
+
+--------------------------------------------------
+Work Experience
+--------------------------------------------------
+- ABC Corp (2024.07 - present)
+  Junior Software Engineer
+  - Backend service development (Python, FastAPI)
+  - Internal tooling and automation
+- DEF Startup (2023.06 - 2023.12, Intern)
+  - Built data ingestion pipelines
+
+--------------------------------------------------
+Skills
+--------------------------------------------------
+- Languages: Python, TypeScript, Go
+- Cloud: GCP, AWS
+- Tools: Docker, Kubernetes, GitHub Actions
+
+--------------------------------------------------
+Notes
+--------------------------------------------------
+This document contains personal information (PII)
+including a resident registration number.
+Handle with care.

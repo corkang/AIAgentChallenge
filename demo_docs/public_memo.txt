@@ -1,0 +1,12 @@
+Public memo
+
+This is a public-facing announcement memo. Anyone in the company,
+and even external visitors, may read this content.
+
+Topic: Office Cafe Renovation Schedule
+- The 1F cafe will be closed from June 1 to June 7 for renovation.
+- During the closure, please use the 3F lounge for coffee and snacks.
+- A new espresso machine will be installed.
+
+No confidential information is included in this document.
+Feel free to share.

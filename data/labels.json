@@ -1,0 +1,88 @@
+{
+  "version": "1.0",
+  "documents": [
+    {
+      "doc_id": "doc_sales_001",
+      "file_name": "sales_leads_100.csv",
+      "path": "demo_docs/sales_leads_100.csv",
+      "sha256": "",
+      "label": "CONFIDENTIAL",
+      "confidentiality": "HIGH",
+      "data_type": "Customer/Prospect List",
+      "owner_team": "Sales",
+      "content_signatures": [
+        "name,company,email,phone",
+        "kim@a.com",
+        "lee@b.com",
+        "Customer/Prospect"
+      ],
+      "policy": {
+        "clipboard": "BLOCK",
+        "external_copy": "BLOCK",
+        "usb_copy": "BLOCK",
+        "local_open": "ALLOW"
+      }
+    },
+    {
+      "doc_id": "doc_code_001",
+      "file_name": "internal_code_snippet.py",
+      "path": "demo_docs/internal_code_snippet.py",
+      "sha256": "",
+      "label": "INTERNAL_SECRET",
+      "confidentiality": "HIGH",
+      "data_type": "Internal Source Code",
+      "owner_team": "Engineering",
+      "content_signatures": [
+        "hgu_internal_payment",
+        "risk_engine",
+        "calculatePartnerCreditLimit",
+        "prod-ledger.company.local"
+      ],
+      "policy": {
+        "clipboard": "BLOCK",
+        "external_copy": "BLOCK",
+        "usb_copy": "BLOCK",
+        "local_open": "ALLOW"
+      }
+    },
+    {
+      "doc_id": "doc_resume_001",
+      "file_name": "resume_personal.txt",
+      "path": "demo_docs/resume_personal.txt",
+      "sha256": "",
+      "label": "PERSONAL",
+      "confidentiality": "LOW",
+      "data_type": "Personal Resume",
+      "owner_team": "Personal",
+      "content_signatures": [
+        "Personal Resume",
+        "990101-1234567"
+      ],
+      "policy": {
+        "clipboard": "WARN",
+        "external_copy": "WARN",
+        "usb_copy": "WARN",
+        "local_open": "ALLOW"
+      }
+    },
+    {
+      "doc_id": "doc_public_001",
+      "file_name": "public_memo.txt",
+      "path": "demo_docs/public_memo.txt",
+      "sha256": "",
+      "label": "PUBLIC",
+      "confidentiality": "NONE",
+      "data_type": "Public Memo",
+      "owner_team": "General",
+      "content_signatures": [
+        "Public memo"
+      ],
+      "policy": {
+        "clipboard": "ALLOW",
+        "external_copy": "ALLOW",
+        "usb_copy": "ALLOW",
+        "local_open": "ALLOW"
+      }
+    }
+  ]
+}
